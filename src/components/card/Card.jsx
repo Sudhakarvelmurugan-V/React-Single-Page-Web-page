@@ -1,0 +1,18 @@
+import Button from "../button/Button";
+
+const Card = ({name, email, btnName}) => {
+  return (
+    <div className="card">
+        <div>
+            <h2 className="card-name">{name}</h2>
+            <p className="card-email">{email}</p>
+        </div>
+
+        <div>
+            <Button name={btnName}/>
+        </div>
+    </div>
+  )
+}
+
+export default Card;
