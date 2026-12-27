@@ -8,7 +8,7 @@ const Card = ({name, email, btnName}) => {
             <p className="card-email">{email}</p>
         </div>
 
-        <div>
+        <div className="card-action">
             <Button name={btnName}/>
         </div>
     </div>
